@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-27",
-  "total": 837,
-  "active_days": 126,
-  "current_streak": 0,
+  "updated": "2026-11-28",
+  "total": 840,
+  "active_days": 127,
+  "current_streak": 1,
   "longest_streak": 12,
   "best_day": 39,
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 47.7
+      "pct": 47.8
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 21.5
+      "pct": 21.4
     },
     {
       "name": "Python",
