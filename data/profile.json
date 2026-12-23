@@ -85,7 +85,7 @@
       "name": "SkyFence",
       "color": "amber",
       "status": "done",
-      "stack": "Java 17 · Spring Boot · React · WebSocket",
+      "stack": "Spring Boot · React · Angular · WebSocket",
       "es": "Alertas en tiempo real cuando una aeronave o un dron entra en una zona restringida.",
       "en": "Real-time alerts when an aircraft or a drone enters a restricted zone.",
       "featured": true,

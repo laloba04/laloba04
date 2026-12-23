@@ -33,7 +33,7 @@
   <img src="https://github.com/laloba04/laloba04/raw/main/assets/es/quests-title.svg?v=b8ee1f24" width="100%" alt="MISIONES">
 </picture>
 
-<a href="https://mariaba.pages.dev/proyectos/skyfence/"><img src="https://github.com/laloba04/laloba04/raw/main/assets/es/quest-skyfence.svg?v=4b16279c" alt="SkyFence — Alertas en tiempo real cuando una aeronave o un dron entra en una zona restringida. (Java 17 · Spring Boot · React · WebSocket)"></a>
+<a href="https://mariaba.pages.dev/proyectos/skyfence/"><img src="https://github.com/laloba04/laloba04/raw/main/assets/es/quest-skyfence.svg?v=fef21d16" alt="SkyFence — Alertas en tiempo real cuando una aeronave o un dron entra en una zona restringida. (Spring Boot · React · Angular · WebSocket)"></a>
 <a href="https://mariaba.pages.dev/proyectos/casinoctf/"><img src="https://github.com/laloba04/laloba04/raw/main/assets/es/quest-casinoctf.svg?v=ece942a7" alt="CasinoCTF — Un casino con 9 retos OWASP para practicar seguridad web. (React · Flask · PostgreSQL · PWA)"></a>
 <br>
 <a href="https://mariaba.pages.dev/proyectos/secaudit/"><img src="https://github.com/laloba04/laloba04/raw/main/assets/es/quest-secaudit.svg?v=95f00e6f" alt="SecAudit — Auditoría pasiva de seguridad web con informes en PDF y HTML. (Python · Go · React)"></a>
