@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "total": 885,
+  "total": 890,
   "active_days": 135,
   "current_streak": 1,
   "longest_streak": 12,
@@ -9,32 +9,32 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 49.0
+      "pct": 51.9
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 20.7
+      "pct": 16.0
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "pct": 11.9
+      "pct": 12.6
     },
     {
       "name": "Swift",
       "color": "#F05138",
-      "pct": 7.4
+      "pct": 7.8
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "pct": 4.6
+      "pct": 5.0
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 2.3
+      "pct": 2.5
     }
   ]
 }
