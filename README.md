@@ -14,13 +14,13 @@
 <a href="https://mariaba.pages.dev/assets/cv/maria-bravo-angulo-cv.pdf"><img src="https://github.com/laloba04/laloba04/raw/main/assets/es/btn-cv.svg?v=c5af8ee2" alt="CV"></a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://github.com/laloba04/laloba04/raw/main/assets/es/mobile/sheet.svg?v=f1175976">
-  <img src="https://github.com/laloba04/laloba04/raw/main/assets/es/sheet.svg?v=3d202a99" width="100%" alt="Ficha de personaje. Clase: Full Stack y Mobile, Cloud Native. Nivel: junior, 1 año y 1 mes en empresa. Base: Bilbao. Gremios: Batura Mobile, Grupo Radimer, BeXReal. Origen: Empecé en sistemas (SMR), entre primero y segundo de DAM hice un curso de Unity (300 h) y terminé especializándome en Cloud Native (600 h). Idiomas: español nativo, euskera B1, inglés intermedio. Entrenando: cursos de Anthropic Academy sobre Claude Code, API y MCP, después DevSecOps.">
+  <source media="(max-width: 600px)" srcset="https://github.com/laloba04/laloba04/raw/main/assets/es/mobile/sheet.svg?v=ab891146">
+  <img src="https://github.com/laloba04/laloba04/raw/main/assets/es/sheet.svg?v=8f7c5a09" width="100%" alt="Ficha de personaje. Clase: Full Stack y Mobile, Cloud Native. Nivel: junior, 1 año y 1 mes en empresa. Base: Bilbao. Gremios: Batura Mobile, Grupo Radimer, BeXReal. Origen: Empecé en sistemas (SMR), entre primero y segundo de DAM hice un curso de Unity (300 h) y terminé especializándome en Cloud Native (600 h). Idiomas: español nativo, euskera B1, inglés intermedio. Entrenando: cursos de Anthropic Academy sobre Claude Code, API y MCP, después DevSecOps.">
 </picture>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://github.com/laloba04/laloba04/raw/main/assets/es/mobile/achievements.svg?v=653e7ac6">
-  <img src="https://github.com/laloba04/laloba04/raw/main/assets/es/achievements.svg?v=3b87946e" width="100%" alt="Logros desbloqueados: Récord: 39 contribuciones en un solo día; Título oficial de DAM (FP Superior); 600 h de especialización Cloud Native; SkyFence desplegada con pipeline DevSecOps; 9 retos OWASP jugables en CasinoCTF; Proyecto final de DAM en equipo: control de acceso BLE con Raspberry Pi; Imágenes Docker de rag-notas sin vulnerabilidades HIGH/CRITICAL corregibles (Trivy en CI); RAG agéntico con LangGraph, MCP, API FastAPI y chat en Angular, con demo grabada (rag-notas); Racha actual: 3 días seguidos.">
+  <source media="(max-width: 600px)" srcset="https://github.com/laloba04/laloba04/raw/main/assets/es/mobile/achievements.svg?v=69245e9a">
+  <img src="https://github.com/laloba04/laloba04/raw/main/assets/es/achievements.svg?v=1d4f1b68" width="100%" alt="Logros desbloqueados: Récord: 39 contribuciones en un solo día; Título oficial de DAM (FP Superior); 600 h de especialización Cloud Native; SkyFence desplegada con pipeline DevSecOps; 9 retos OWASP jugables en CasinoCTF; Proyecto final de DAM en equipo: control de acceso BLE con Raspberry Pi; Imágenes Docker de rag-notas sin vulnerabilidades HIGH/CRITICAL corregibles (Trivy en CI); RAG agéntico con LangGraph, MCP, API FastAPI y chat en Angular, con demo grabada (rag-notas); Racha actual: 4 días seguidos.">
 </picture>
 
 <picture>
